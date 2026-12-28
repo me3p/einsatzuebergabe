@@ -1,1 +1,13 @@
-{"addons":{"einsatzuebergabe@feuerwehr-dokumentation":{"updates":[]}}}
+{
+  "addons": {
+    "einsatzuebergabe@feuerwehr-dokumentation": {
+      "updates": [
+        {
+          "version": "0.5.0",
+          "update_link": "https://meeppoo.github.io/einsatzuebergabe/einsatzuebergabe-0.5.0.xpi",
+          "update_hash": "sha256:8f4c25f1ec82cead6b9338082aeb55c480d2474f23c0d92d16de6f4a93f80f08"
+        }
+      ]
+    }
+  }
+}
