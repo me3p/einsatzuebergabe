@@ -3,9 +3,9 @@
     "einsatzuebergabe@feuerwehr-dokumentation": {
       "updates": [
         {
-          "version": "0.6.1",
-          "update_link": "https://me3p.github.io/einsatzuebergabe/einsatzuebergabe-0.6.1.xpi",
-          "update_hash": "sha256:bf3594bdeb03e185f8d321309181ccc04abb9254d038b9431b70af5c2df3ba93"
+          "version": "0.7.0",
+          "update_link": "https://me3p.github.io/einsatzuebergabe/einsatzuebergabe-0.7.0.xpi",
+          "update_hash": "sha256:5c0c3bc42a53e3fb71b887c777d7b1e85f15947c7fff4791ace2572ea74f9c1e"
         }
       ]
     }
